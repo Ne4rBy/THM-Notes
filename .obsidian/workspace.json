@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "ee6e6c00e0c32baa",
+    "type": "split",
+    "children": [
+      {
+        "id": "56c021ec72cb5bd3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a15eeb363201f529",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "4 Web Application Pentesting/2 JWT Security.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2 JWT Security"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7a356f59c345e4c9",
+    "type": "split",
+    "children": [
+      {
+        "id": "26db05d4e2946650",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "13d4e569d969ee86",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "16f61cf083fe44ed",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "active",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5059d729dff8b7b4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 304.5
+  },
+  "right": {
+    "id": "8c9c47cbcf25f77a",
+    "type": "split",
+    "children": [
+      {
+        "id": "ef4d58bc2c7d50a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "5d92937398bd5483",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Pre Security/Network Fundamentals/Networking.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Networking"
+            }
+          },
+          {
+            "id": "73070ca55c9d46c4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Pre Security/Network Fundamentals/Networking.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Networking"
+            }
+          },
+          {
+            "id": "c7c54d323aa24b33",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5690b41fb1cf8d17",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Pre Security/Network Fundamentals/Networking.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Networking"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "a15eeb363201f529",
+  "lastOpenFiles": [
+    "4 Web Application Pentesting/1 Session Management.md",
+    "4 Web Application Pentesting/2 JWT Security.md",
+    "4 Web Application Pentesting/0 Authentication.md",
+    "3 Web Fundamentals/1 Introduction to Web Hacking/2 Subdomain Enumeration.md",
+    "4 Web Application Pentesting",
+    "3 Web Fundamentals/1 Introduction to Web Hacking/3 Authentication Bypass.md",
+    "1 Cyber Security 101/2 Windows Fundamentals/3 Active Directory Basics.md",
+    "2 Jr Penetration Tester/6 Privilege Escalation/1 Linux Privilege Escalation.md",
+    "1 Cyber Security 101/6 Exploitation Basics/0 Metasploit - Introduction.md",
+    "1 Cyber Security 101/6 Exploitation Basics/1 Metasploit - Exploitation.md",
+    "1 Cyber Security 101/6 Exploitation Basics/2 Metasploit - Meterpreter.md",
+    "2 Jr Penetration Tester/6 Privilege Escalation/2 Windows Privilege Escalation.md",
+    "1 Cyber Security 101/4 Networking/4 Wireshark - The Basics.md",
+    "1 Cyber Security 101/7 Web Hacking/2 SQL Fundamentals.md",
+    "2 Jr Penetration Tester/3 Network Security/0 Passive Reconnaissance.md",
+    "1 Cyber Security 101/8 Offensive Tools/3 SQLMap - The Basics.md",
+    "2 Jr Penetration Tester/1 Introduction to Web Hacking/9 SQL Injection.md",
+    "2 Jr Penetration Tester/6 Privilege Escalation/0 What the Shell.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals/4 File Upload Vulnerability.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals/3 OWASP Top 10 - 2021.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals/2 Burp Suite - The Basics.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals/0 How Websites Work.md",
+    "3 Web Fundamentals/4 OWASP Top 10 - 2021.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals/1 HTTP in Detail.md",
+    "3 Web Fundamentals/3 Web Hacking Fundamentals",
+    "3 Web Fundamentals/New folder",
+    "2 Jr Penetration Tester/6 Privilege Escalation",
+    "2 Jr Penetration Tester/5 Metaslpoit Framework/2 Metasploit - Meterpreter.md",
+    "2 Jr Penetration Tester/5 Metaslpoit Framework/1 Metasploit - Exploitation.md",
+    "2 Jr Penetration Tester/5 Metaslpoit Framework/0 Metasploit - Introduction.md",
+    "2 Jr Penetration Tester/5 Metaslpoit Framework",
+    "2 Jr Penetration Tester/4 Vulnerability Research",
+    "2 Jr Penetration Tester/3 Network Security",
+    "2 Jr Penetration Tester/2 Burp Suite",
+    "2 Jr Penetration Tester/1 Introduction to Web Hacking",
+    "2 Jr Penetration Tester/0 Introduction to Pentesting",
+    "img/Network Fundamentals/Packets & Frames/vlan.svg",
+    "img/Network Fundamentals/Packets & Frames/swich.svg",
+    "img/Network Fundamentals/Packets & Frames/2.svg",
+    "img/Network Fundamentals/Packets & Frames/1.svg",
+    "img/Network Fundamentals/OSI Model/cat.svg",
+    "img/Network Fundamentals/Intro to LAN/dhcp.png",
+    "img/Network Fundamentals/Intro to LAN/arp.png",
+    "img/Network Fundamentals/Intro to LAN/departaments.png",
+    "img/Network Fundamentals/Intro to LAN/router.png",
+    "img/Network Fundamentals/Intro to LAN/switch.png"
+  ]
+}
